@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lee2021 – SSVEP paradigm of the Mobile BCI dataset",
-  "description": "This dataset contains the steady-state visual evoked potential (SSVEP) paradigm from the Mobile BCI dataset, recorded with scalp EEG while participants stood, walked, and ran on a treadmill. Participants viewed visual flicker stimuli at three frequencies (5.45, 8.57, and 12 Hz) across multiple sessions. It supports research on brain-computer interfaces that remain robust to motion and was reformatted to BIDS through MOABB.",
-  "methods_description": "EEG was recorded with a BrainAmp amplifier using Ag/AgCl electrodes (reference FCz, ground Fpz) plus EOG channels. Participants attended to visual flicker targets at 5.45, 8.57, and 12 Hz in 5 s trials while standing, walking, and running on a treadmill. Reported classifiers are rLDA and CCA.",
+  "description": "This dataset contains the steady-state visual evoked potential (SSVEP) paradigm of the Mobile BCI dataset, with scalp and ear-EEG recorded from healthy participants while standing, walking, and running on a treadmill. Participants attended to visual flickers at three frequencies (5.45, 8.57, and 12 Hz) in trials of 5 s each, across multiple sessions. It supports research on brain-computer interfaces that remain usable during locomotion.",
+  "methods_description": "EEG was recorded at 500 Hz with a BrainAmp amplifier using 32 scalp and 14 ear electrodes plus 4 EOG channels, referenced to FCz with ground at Fpz. Participants viewed visual flicker stimuli at 5.45, 8.57, and 12 Hz in 5 s trials while standing, walking, and running. Classification used rLDA and CCA.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -105,8 +105,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "337bfbcdd8eed6ef7cd6ca3beb81fae54effa8da32030136b0a36564adf70c57"
+  "source_hash": "33d9f7873f823cb6b016d746ab1c5bde9e47ca82d42a28da38c128c763c326d8"
 }
