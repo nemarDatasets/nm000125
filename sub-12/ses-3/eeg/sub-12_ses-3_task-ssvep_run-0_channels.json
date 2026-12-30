@@ -1,3 +1,3 @@
 {
-	"Description": "Channel information (46 EEG channels)."
+	"Description": "Channel information (32 scalp-EEG, 14 ear-EEG and 4 EOG channels)."
 }
