@@ -1,0 +1,54 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+DataFile=sub-14_ses-5_task-ssvep_run-0_eeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0,00000000000000000000
+Mk2=Stimulus,S 12,2001,1,0
+Mk3=Stimulus,S 11,6303,1,0
+Mk4=Stimulus,S 11,10600,1,0
+Mk5=Stimulus,S 11,14872,1,0
+Mk6=Stimulus,S 12,19149,1,0
+Mk7=Stimulus,S 13,23421,1,0
+Mk8=Stimulus,S 11,27704,1,0
+Mk9=Stimulus,S 13,32646,1,0
+Mk10=Stimulus,S 11,36916,1,0
+Mk11=Stimulus,S 12,41188,1,0
+Mk12=Stimulus,S 13,45492,1,0
+Mk13=Stimulus,S 13,49764,1,0
+Mk14=Stimulus,S 13,54035,1,0
+Mk15=Stimulus,S 13,58305,1,0
+Mk16=Stimulus,S 13,62576,1,0
+Mk17=Stimulus,S 13,70367,1,0
+Mk18=Stimulus,S 11,74638,1,0
+Mk19=Stimulus,S 12,78910,1,0
+Mk20=Stimulus,S 11,83265,1,0
+Mk21=Stimulus,S 13,87536,1,0
+Mk22=Stimulus,S 11,91807,1,0
+Mk23=Stimulus,S 12,96079,1,0
+Mk24=Stimulus,S 12,100358,1,0
+Mk25=Stimulus,S 12,104629,1,0
+Mk26=Stimulus,S 12,108900,1,0
+Mk27=Stimulus,S 11,113170,1,0
+Mk28=Stimulus,S 12,117442,1,0
+Mk29=Stimulus,S 12,121712,1,0
+Mk30=Stimulus,S 12,125984,1,0
+Mk31=Stimulus,S 12,130264,1,0
+Mk32=Stimulus,S 13,155798,1,0
+Mk33=Stimulus,S 12,160078,1,0
+Mk34=Stimulus,S 12,164350,1,0
+Mk35=Stimulus,S 13,168620,1,0
+Mk36=Stimulus,S 11,172890,1,0
+Mk37=Stimulus,S 11,177162,1,0
+Mk38=Stimulus,S 11,181433,1,0
+Mk39=Stimulus,S 11,185705,1,0
+Mk40=Stimulus,S 11,189976,1,0
+Mk41=Stimulus,S 13,194247,1,0
+Mk42=Stimulus,S 12,198517,1,0
+Mk43=Stimulus,S 12,202788,1,0
+Mk44=Stimulus,S 11,207061,1,0
+Mk45=Stimulus,S 11,211331,1,0
+Mk46=Stimulus,S 12,215603,1,0
+Mk47=Stimulus,S 13,240586,1,0
+Mk48=Stimulus,S 11,244857,1,0

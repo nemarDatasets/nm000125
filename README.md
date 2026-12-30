@@ -15,11 +15,19 @@ SSVEP paradigm of the Mobile BCI dataset.
 - **Trial interval**: [0, 5] s
 - **File format**: BrainVision
 
+## Recordings
+
+Each recording is the original 500 Hz file from the authors' OSF project, byte for byte.
+
+Subject 18 has no session 5. The file published for it is identical to subject 5's session 5, which matches subject 5's ERP recording of the same session. The duplicate stays in `sourcedata/sub-18/ses-05/`.
+
+`sourcedata/bids-1.0.3/` keeps the recordings of versions up to 1.0.3. They hold a processed copy of the EEG, resampled to 100 Hz and high-pass filtered near 0.5 Hz, together with 27 motion-sensor channels (accelerometer, gyroscope and magnetometer of three sensors, names starting with `H`, `L` and `R`), which the 500 Hz files do not have. Their `channels.tsv` files type these motion channels as EEG.
+
 ## Acquisition
 
-- **Sampling rate**: 100.0 Hz
-- **Number of channels**: 73
-- **Channel types**: eeg=73
+- **Sampling rate**: 500.0 Hz
+- **Number of channels**: 50
+- **Channel types**: eeg=46 (32 scalp, 14 ear), eog=4
 - **Montage**: standard_1005
 - **Hardware**: BrainAmp (Brain Product GmbH)
 - **Reference**: FCz
